@@ -11,11 +11,13 @@
 - Увеличение пожизненной ценности клиентов
 
 ## 📁 Структура проекта
+
+```
 rfm-pharmacy-analysis/
 ├── README.md
 ├── sql/
 │   └── rfm_analysis.sql
-├── screenshots/
+├── dashboard_screenshots/
 │   ├── rfm_overview_metrics.png
 │   ├── dashboard_rfm_segment_averages.png
 │   ├── dashboard_rfm_customer_value_matrix.png
@@ -23,6 +25,7 @@ rfm-pharmacy-analysis/
 ├── documentation/
 │   ├── RFM_Methodology.pdf
 │   └── RFM_Report.pdf
+```
 
 
 ## 🛠 Техническая реализация
@@ -44,21 +47,20 @@ rfm-pharmacy-analysis/
 ## 📊 Дашборд RFM-анализа
 
 ### 1. Общие показатели
-![Общие показатели](./screenshots/rfm_overview_metrics.png)
-*Ключевые метрики и общая статистика продаж. Сегментация клиентов и их вклад в выручку (наглядно показано распределение массы клиентов по сегментам и их влияние на общий доход)*
+![Общие показатели](dashboard_screenshots/rfm_overview_metrics.png)
+*Ключевые метрики и общая статистика продаж*
 
 ### 2. Средние показатели по сегментам  
-![Средние показатели](./screenshots/dashboard_rfm_segment_averages.png)
-*Средние значения R-F-M по сегментам лояльности. Иллюстрирует паттерны поведения клиентов внутри каждого сегмента.*
+![Средние показатели](dashboard_screenshots/dashboard_rfm_segment_averages.png)
+*Средние значения R-F-M по сегментам лояльности*
 
 ### 3. Карта ценности клиентов
-![Карта ценности](./screenshots/dashboard_rfm_customer_value_matrix.png)
-*Визуализирует распределение клиентов по их ценности для компании, помогает определить целевые группы для маркетинговых стратегий.*
+![Карта ценности](dashboard_screenshots/dashboard_rfm_customer_value_matrix.png)
+*Визуализация распределения клиентов по ценности*
 
 ### 4. Результаты анализа
-![Результаты анализа](./screenshots/dashboard_rfm_analysis_results.png)
+![Результаты анализа](dashboard_screenshots/dashboard_rfm_analysis_results.png)
 *Детальная таблица с данными RFM-анализа*
-
 ## 📈 Ключевые результаты
 
 ### Распределение клиентов
@@ -89,5 +91,6 @@ rfm-pharmacy-analysis/
 - Бизнес-аналитика
 
 ---
+
 
 *Проект выполнен с использованием учебной базы данных Apteka*
