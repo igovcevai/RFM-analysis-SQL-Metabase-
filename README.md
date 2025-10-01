@@ -81,7 +81,7 @@ rfm-pharmacy-analysis/
 
 - [📋 Методология анализа](./documentation/RFM_Methodology.pdf) - технические детали и расчеты
 - [📊 Полный отчет](./documentation/RFM_Report.pdf) - бизнес-выводы и рекомендации
-- [💾 SQL запросы](./sql/rfm_analysis.sql) - исходный код анализа
+- [💾 SQL запрос](./sql/rfm_analysis.sql) - исходный код анализа
 
 ## 💡 Навыки и компетенции
 - Анализ клиентских данных
@@ -94,4 +94,5 @@ rfm-pharmacy-analysis/
 
 
 *Проект выполнен с использованием учебной базы данных Apteka*
+
 
